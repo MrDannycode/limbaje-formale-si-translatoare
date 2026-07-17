@@ -1,0 +1,34 @@
+// Literali intregi in bazele 10, 8 si 16
+a = 2 * 5;
+b = 200, c = 400 / 2;
+d = 012;
+e = 0x10UL;
+
+/* Operanzi reali de simpla si dubla precizie */
+f = 1.5f;
+A = 2.25;
+
+print a;
+print c;
+print d + e;
+print f + A;
+
+if (a == 10 && c >= 200)
+    print 1;
+else
+    print 0;
+
+for (i = 0; i < 3; i++) {
+    c += i;
+}
+print c;
+
+while (a > 8) {
+    --a;
+}
+print a;
+print a++;
+print ++a;
+
+// Operatori pe biti, deplasare si operator conditional
+print ((e >> 1) & 7) == 0 ? 100 : 101;

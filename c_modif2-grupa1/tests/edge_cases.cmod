@@ -1,0 +1,8 @@
+a = 0xDEAD;
+print a & 0xFF;
+f = 0x1.fp2;
+print f;
+A = 4;
+print A != a;
+print 0 && (1 / 0);
+print 1 || (1 / 0);
