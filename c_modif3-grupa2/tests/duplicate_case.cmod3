@@ -1,0 +1,7 @@
+a = 1;
+switch (a) {
+case 1:
+    println 1;
+case 1:
+    println 2;
+}

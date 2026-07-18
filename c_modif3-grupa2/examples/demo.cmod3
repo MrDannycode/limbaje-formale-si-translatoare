@@ -1,0 +1,52 @@
+// Literali intregi in bazele 10, 8 si 16
+a = 2 * 5;
+b = 200, c = 400 / 2;
+d = 012;
+e = 0x10UL;
+
+/* Operanzi reali de simpla si dubla precizie */
+f = 1.5f;
+A = 2.25;
+
+println a;
+println c;
+println d + e;
+println f + A;
+
+while (a > 8) {
+    --a;
+}
+println a;
+
+do {
+    a++;
+} while (a < 10);
+println a;
+
+s = 2;
+switch (s) {
+case 1:
+    println 100;
+    break;
+case 2:
+    println 200;
+    c += 1;
+    break;
+default:
+    println 300;
+}
+println c;
+
+// Fall-through, la fel ca in C
+s = 1;
+switch (s) {
+case 1:
+    println 1;
+case 2:
+    println 2;
+    break;
+default:
+    println 0;
+}
+
+println ((e >> 1) & 7) == 0 ? 100 : 101;
