@@ -1,0 +1,17 @@
+a = "abc";
+b = "HM", c = "bc";
+
+~(a + b);
+++"bnh";
+"bnh"--;
+^"abGn";
+"ab" * 3;
+"abcd" / 3;
+"abcd" # 3;
+a + b;
+"abcde" - c;
+"abc" == a;
+"abc" != b;
+"abc" >= "mnpp";
+"abc" < "mnpp";
+"gh\"\\\101";
